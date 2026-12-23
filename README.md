@@ -2,8 +2,6 @@
 
 Aydın Söke kahvehanelerinde oynanan Kanlı Okey'in Windows oyunu.
 
-### [Oyunu İndir Ve Kur](https://github.com/Tekniva-AI/kanli-okey/releases/latest/download/KanliOkey-Kurulum.msi)
+### [Oyunu İndir](https://github.com/Tekniva-AI/kanli-okey/releases/latest/download/KanliOkey-Kurulum.exe)
 
-Kurmadan oynamak istersen [zip dosyasını](https://github.com/Tekniva-AI/kanli-okey/releases/latest/download/KanliOkey-Windows.zip) indirip bir klasöre çıkar.
-
-Yeni sürüm çıkınca oyun ana menüde haber verir ve kendini günceller. Burada yalnız paketlenmiş oyun bulunur.
+Bir kez kurman yeter. Oyun ve bütün güncellemeler launcher'dan iner. İnternetten oynamak için son sürüm gerekir; internet yoksa bilgisayara karşı oynayabilirsin.
